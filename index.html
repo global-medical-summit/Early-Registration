@@ -4,94 +4,45 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Global Medical Summit — Early Registration Deadline</title>
-
-  <!-- Universal Add-to-Calendar button (free, open-source) -->
-  <script src="https://cdn.jsdelivr.net/npm/add-to-calendar-button@2" async defer></script>
-
   <style>
-    :root { --bg:#0b1220; --card:#111a2c; --text:#fff; --link:#b3d4ff; }
     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
          display:flex;min-height:100vh;align-items:center;justify-content:center;
-         background:var(--bg);color:var(--text);margin:0;padding:24px}
-    .card{max-width:720px;width:100%;background:var(--card);border-radius:18px;
+         background:#0b1220;color:#fff;margin:0;padding:24px}
+    .card{max-width:720px;width:100%;background:#111a2c;border-radius:18px;
           padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
     h1{margin:.1em 0 .2em;font-size:1.6rem}
     h2{margin:1.2em 0 .3em;font-size:1.1rem}
     p{opacity:.92;line-height:1.55;margin:.3em 0 1em}
-    .meta{opacity:.85;margin:.4em 0 1.2em}
-    .fallback{margin-top:18px;padding:12px;border-radius:12px;background:#0d1526}
-    .fallback a{color:var(--link);text-decoration:underline}
-    ul{margin:.3em 0 .8em 1.1em}
+    a.button{display:inline-block;margin:.3em 0;padding:12px 18px;
+             background:#0066cc;color:#fff;text-decoration:none;
+             border-radius:8px;font-weight:bold}
+    a.button:hover{background:#004c99}
   </style>
 </head>
 <body>
   <div class="card">
     <h1>Global Medical Summit</h1>
-    <p class="meta">
-      <strong>Deadline:</strong> Monday, <strong>Sept 15, 2025</strong> (all day)<br>
-      <strong>What:</strong> Early Registration <strong>Closes</strong><br>
-      <strong>Time zone:</strong> Africa/Cairo
-    </p>
-    <p>
-      Add this deadline to your calendar so you don’t miss early registration.
-    </p>
+    <p><strong>Deadline:</strong> Monday, Sept 15, 2025<br>
+       <strong>What:</strong> Early Registration Closes<br>
+       <strong>Time zone:</strong> Africa/Cairo</p>
+    <p>Add this deadline to your Google Calendar so you don’t miss it.</p>
 
-    <!-- MAIN: Early Registration Closes (all-day) -->
+    <!-- Main Deadline -->
     <h2>➕ Add the Deadline (Sept 15)</h2>
-    <add-to-calendar-button
-      name="Early Registration Closes — Global Medical Summit"
-      startDate="2025-09-15"
-      endDate="2025-09-16"           <!-- endDate = next day for all-day -->
-      timeZone="Africa/Cairo"
-      location="The Greek Campus, Cairo"
-      options="'Apple','Google','Outlook.com','iCal','Microsoft365','Yahoo'"
-      description="Early registration for the Global Medical Summit closes on Sept 15, 2025. Complete your registration before the deadline."
-      iCalFileName="gms-early-registration-deadline-2025"
-      lightMode="system"
-      hideIcon
-    ></add-to-calendar-button>
+    <a class="button" target="_blank"
+      href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Early%20Registration%20Closes%20%E2%80%94%20Global%20Medical%20Summit&dates=20250915/20250916&ctz=Africa%2FCairo&location=The%20Greek%20Campus%2C%20Cairo&details=Early%20registration%20for%20the%20Global%20Medical%20Summit%20closes%20on%20Sept%2015%2C%202025.%20Complete%20your%20registration%20before%20the%20deadline.">
+      Add to Google Calendar
+    </a>
 
-    <!-- OPTIONAL: One-day-prior reminder as a separate all-day event -->
+    <!-- 1-day prior reminder -->
     <h2>🔔 Optional: 1-Day Prior Reminder (Sept 14)</h2>
-    <add-to-calendar-button
-      name="Reminder: Early Registration closes tomorrow — Global Medical Summit"
-      startDate="2025-09-14"
-      endDate="2025-09-15"
-      timeZone="Africa/Cairo"
-      location="The Greek Campus, Cairo"
-      options="'Apple','Google','Outlook.com','iCal','Microsoft365','Yahoo'"
-      description="Heads-up: Early registration closes tomorrow (Sept 15, 2025)."
-      iCalFileName="gms-early-reg-reminder-1day-2025"
-      lightMode="system"
-      hideIcon
-    ></add-to-calendar-button>
-
-    <!-- Fallback links (useful if in-app browser blocks scripts) -->
-    <div class="fallback">
-      <p>If the buttons don’t appear, use these direct links:</p>
-      <ul>
-        <li>
-          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Early%20Registration%20Closes%20%E2%80%94%20Global%20Medical%20Summit&dates=20250915/20250916&ctz=Africa%2FCairo&location=The%20Greek%20Campus%2C%20Cairo&details=Early%20registration%20closes%20on%20Sept%2015%2C%202025.%20Complete%20your%20registration%20before%20the%20deadline.">
-            Add Deadline to Google Calendar (Sept 15)
-          </a>
-        </li>
-        <li>
-          <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reminder%3A%20Early%20Registration%20closes%20tomorrow%20%E2%80%94%20Global%20Medical%20Summit&dates=20250914/20250915&ctz=Africa%2FCairo&location=The%20Greek%20Campus%2C%20Cairo&details=Heads-up%3A%20Early%20registration%20closes%20tomorrow%20(Sept%2015%2C%202025).">
-            Add 1-Day Prior Reminder to Google Calendar (Sept 14)
-          </a>
-        </li>
-        <li>
-          <!-- Simple ICS for the deadline (all-day). iOS will open in Apple Calendar -->
-          <a href="gms-early-registration-deadline-2025.ics">Download ICS for Apple Calendar (Deadline)</a>
-        </li>
-        <li>
-          <!-- Simple ICS for the reminder (all-day) -->
-          <a href="gms-early-reg-reminder-1day-2025.ics">Download ICS for Apple Calendar (1-Day Reminder)</a>
-        </li>
-      </ul>
-      <p class="meta">Tip: If you opened this from Instagram, tap ••• then “Open in Safari/Chrome”.</p>
-    </div>
+    <a class="button" target="_blank"
+      href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Reminder%3A%20Early%20Registration%20closes%20tomorrow%20%E2%80%94%20Global%20Medical%20Summit&dates=20250914/20250915&ctz=Africa%2FCairo&location=The%20Greek%20Campus%2C%20Cairo&details=Reminder%3A%20Early%20registration%20closes%20tomorrow%20(Sept%2015%2C%202025).">
+      Add Reminder to Google Calendar
+    </a>
   </div>
 </body>
 </html>
+
+
 
